@@ -1,0 +1,10 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="85" height="32" viewBox="0 0 85 32"><title>Kotlin</title><rect x=".5" y=".5" width="84" height="31" rx="6" fill="#21162e" stroke="#593953"/><rect x="5" y="4" width="24" height="24" rx="5" fill="#fff5eb"/><g transform="translate(7,6) scale(.15625)">
+  <defs>
+    <linearGradient id="a" x1="500.003" x2="-.097" y1="579.106" y2="1079.206" gradientTransform="translate(15.534 -96.774) scale(.1939)" gradientUnits="userSpaceOnUse">
+      <stop offset=".003" stop-color="#e44857"/>
+      <stop offset=".469" stop-color="#c711e1"/>
+      <stop offset="1" stop-color="#7f52ff"/>
+    </linearGradient>
+  </defs>
+  <path fill="url(#a)" d="M112.484 112.484H15.516V15.516h96.968L64 64Zm0 0"/>
+</g><text x="35" y="21" font-family="Arial,Helvetica,sans-serif" font-size="14" fill="#fff4e7" font-weight="600">Kotlin</text></svg>
